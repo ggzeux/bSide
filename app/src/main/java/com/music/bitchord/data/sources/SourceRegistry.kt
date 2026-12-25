@@ -310,7 +310,7 @@ object SourceRegistry {
             TAG,
             "${current.displayName}: manifest now says allowDownloads=$allowDownloads " +
                 "checkValidLossless=$checkValidLossless qualityOptions=${qualityOptions.map { it.value }} " +
-                "bSideAuth=$bSideAuth",
+                "bSideAuth=$bitchordAuth",
         )
         publish(
             configs.value.map {

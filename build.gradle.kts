@@ -5,8 +5,8 @@ buildscript {
     }
     dependencies {
         /*
-         * Overrides the D8/R8 that AGP 8.10.1 bundles (8.10.9). Gradle's conflict
-         * resolution picks the higher version, so this is the whole mechanism.
+         * Keeps D8/R8 at 8.13.23 or newer. Gradle's conflict resolution picks
+         * the higher version, including anything bundled by a newer AGP.
          *
          * 8.10.x miscompiles `NowPlayingScreen`, which is large enough — 36
          * parameters, ~5,500 dex instructions, registers past v287 — to hit a
@@ -21,13 +21,12 @@ buildscript {
          * ART's verifier rejects the whole class for that, so the dev build died
          * with a VerifyError the moment the player composed. The JVM bytecode
          * kotlinc produces is valid — the fault is entirely in the dex lowering,
-         * and it is fixed as of 8.11.32. 8.13.x is the newest 8.x line, and also
-         * the first to read Kotlin 2.3 @Metadata: 8.10.9 caps out at 2.2.0 and
-         * warns "malformed kotlin.Metadata" on every class this project compiles.
+         * and it is fixed as of 8.11.32. R8 8.13.x also reads Kotlin 2.3
+         * @Metadata, unlike the version bundled by AGP 8.10.x.
          *
          * Only debug dexing is affected — release-mode allocation keeps the
          * palette in place, which is why prod builds were fine and only dev
-         * crashed. Removable once AGP itself bundles something past 8.11.32.
+         * crashed.
          */
         classpath("com.android.tools:r8:8.13.23")
     }
@@ -66,8 +65,8 @@ extra["bSideVersionName"] = "1.2"
 extra["bSideBetaSuffix"] = ""
 
 plugins {
-    id("com.android.application") version "8.10.1" apply false
-    id("com.android.library") version "8.10.1" apply false
+    id("com.android.application") version "8.13.2" apply false
+    id("com.android.library") version "8.13.2" apply false
     id("org.jetbrains.kotlin.android") version "2.5.0" apply false
     id("org.jetbrains.kotlin.multiplatform") version "2.5.0" apply false
     id("org.jetbrains.kotlin.jvm") version "2.5.0" apply false
