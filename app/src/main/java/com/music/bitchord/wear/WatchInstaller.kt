@@ -313,7 +313,7 @@ object WatchInstaller {
                 // wake it to answer the phone until then. It is also the
                 // clearest way to tell the wearer it worked.
                 runCatching {
-                    manager.openStream("exec:am start -n ${app.packageName}/com.music.bSide.wear.WearActivity").use { stream ->
+                    manager.openStream("exec:am start -n ${app.packageName}/com.music.bitchord.wear.WearActivity").use { stream ->
                         withTimeoutOrNull(10_000) { runInterruptible { stream.openInputStream().read(ByteArray(256)) } }
                     }
                 }

@@ -31,7 +31,7 @@ val signing = Properties().apply {
 val betaSuffix = rootProject.extra["bSideBetaSuffix"] as String
 
 android {
-    namespace = "com.music.bSide.wear"
+    namespace = "com.music.bitchord.wear"
     compileSdk = 36
 
     defaultConfig {
