@@ -1,0 +1,18 @@
+bSide 1.2 — Branding migration
+================================
+
+BRAND / NAME CHANGES
+- SETTINGS UI: BitChord 1.12 -> bSide 1.2.
+- REPLAY: BitChord Replay -> bSide Replay.
+- App display name: BitChord -> bSide.
+- App footer, update messages, onboarding, TV UI, widgets, notifications, diagnostics labels, and sharing labels now identify as bSide.
+- Four bSide Liquid Glass icon variants are the only selectable app icon options.
+
+SOURCE-COMPATIBILITY NOTES
+- Kotlin package namespace and Android application IDs (com.music.bitchord) remain unchanged in this branding-only release to preserve compatibility with existing installs, imports, deep links, and stored app data.
+- Legacy protocol schemes, backend URLs, storage keys, and upstream repository coordinates remain unchanged where changing them would break existing integrations. They are internal compatibility identifiers, not the app's displayed identity.
+- Original copyright notices and third-party license attributions are preserved.
+
+VERSION
+- App version name: 1.2.
+- Source archive: bSide-1.12.1.zip.
