@@ -73,7 +73,7 @@ if (addonAuthServer.isEmpty()) {
 val betaSuffix = rootProject.extra["bSideBetaSuffix"] as String
 
 android {
-    namespace = "com.music.bSide"
+    namespace = "com.music.bitchord"
     // InnerTubeX's AAR requires compiling against 37; targetSdk (runtime behaviour) stays 36.
     compileSdk = 37
 

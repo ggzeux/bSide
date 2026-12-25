@@ -15,7 +15,7 @@ enum class AppIcon(val alias: String, val iconRes: Int, val labelRes: Int, val p
     LiquidGlassClearDark("LauncherGlassClearDark", R.mipmap.bside_liquid_glass_clear_dark, R.string.app_icon_liquid_glass_clear_dark);
 
     private fun component(context: Context) =
-        ComponentName(context.packageName, "com.music.bSide.$alias")
+        ComponentName(context.packageName, "com.music.bitchord.$alias")
 
     companion object {
         fun current(context: Context): AppIcon {
