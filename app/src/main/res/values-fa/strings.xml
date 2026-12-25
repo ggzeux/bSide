@@ -351,7 +351,6 @@
     <string name="show_listen_together_button">نمایش دکمهٔ گوش دادن هم‌زمان</string>
     <string name="show_listen_together_button_subtitle">وقتی خاموش باشد، پخش‌کننده فقط دکمهٔ خروجی صدا را بین متن آهنگ و صف نشان می‌دهد</string>
     <string name="app_icon">آیکون برنامه</string>
-    <string name="app_icon_default">پیش‌فرض</string>
     <string name="theme">تم</string>
     <string name="font">فونت</string>
     <string name="font_default">پیش‌فرض</string>
@@ -575,7 +574,6 @@
     <string name="shared_link">پیوند اشتراک‌گذاری‌شده</string>
     <string name="opened_file">فایل بازشده</string>
     <string name="radio_started">رادیوی %1$s شروع شد</string>
-    <string name="saved_to_bSide_folder">در Music/bSide ذخیره شد</string>
     <string name="nothing_downloading">چیزی در حال دانلود نیست</string>
     <string name="nothing_to_explore">در حال حاضر چیزی برای کاوش نیست</string>
     <string name="no_youtube_music_results">نتیجه‌ای از یوتیوب موزیک یافت نشد</string>
@@ -977,7 +975,6 @@
     </plurals>
     <string name="no_local_albums">هنوز چیزی در اینجا متعلق به یک آلبوم یا لیست پخش نیست. یک آلبوم یا لیست پخش کامل را دانلود کنید تا اینجا نمایش داده شود.</string>
     <string name="play_your_replay">پخش بازپخش شما</string>
-    <string name="counted_on_device_with_bSide">محاسبه‌شده روی این دستگاه با بیت‌کورد</string>
     <string name="this_month">این ماه</string>
     <string name="replay_this_week">این هفته</string>
     <string name="replay_period_weekly">هفتگی</string>
