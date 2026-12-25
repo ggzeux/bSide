@@ -112,6 +112,6 @@ android {
 
 compose.resources {
     publicResClass = true
-    packageOfResClass = "com.music.bSide.sharedui.resources"
+    packageOfResClass = "com.music.bitchord.sharedui.resources"
     generateResClass = always
 }
