@@ -11,9 +11,9 @@
 
 <br/>
 
-[![Latest release](https://img.shields.io/github/v/release/TeamBitChord/bSide?style=for-the-badge&labelColor=0d1117)](https://github.com/TeamBitChord/bSide/releases)
-[![License](https://img.shields.io/github/license/TeamBitChord/bSide?style=for-the-badge&labelColor=0d1117)](https://github.com/TeamBitChord/bSide/blob/main/LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/TeamBitChord/bSide/total?style=for-the-badge&labelColor=0d1117)](https://github.com/TeamBitChord/bSide/releases)
+[![Latest release](https://img.shields.io/github/v/release/ggzeux/bSide?style=for-the-badge&labelColor=0d1117)](https://github.com/ggzeux/bSide/releases)
+[![License](https://img.shields.io/github/license/ggzeux/bSide?style=for-the-badge&labelColor=0d1117)](https://github.com/TeamBitChord/bSide/blob/main/LICENSE)
+[![Downloads](https://img.shields.io/github/downloads/ggzeux/bSide/total?style=for-the-badge&labelColor=0d1117)](https://github.com/ggzeux/bSide/releases)
 [![Listening now](https://api.bitchord.kushagrasingh.in/api/stats/live/badge.svg)](https://api.bitchord.kushagrasingh.in/api/stats/live)
 
 <br/>
@@ -90,11 +90,11 @@
 
 <h1><a id="download"></a>Download</h1>
 
-<a href="https://github.com/TeamBitChord/bSide/releases" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/supported/android/cozy.svg" alt="Download for Android" height="55"/></a>
+<a href="https://github.com/ggzeux/bSide/releases" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/supported/android/cozy.svg" alt="Download for Android" height="55"/></a>
 
-Grab the latest signed APK from the [Releases](https://github.com/TeamBitChord/bSide/releases) page. Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
+Grab the latest signed APK from the [Releases](https://github.com/ggzeux/bSide/releases) page. Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
 
-On Windows, macOS, Linux or the web? Get **[bSide for PC](https://github.com/TeamBitChord/bSide-PC)**.
+On Windows, macOS, Linux or the web? Get **[bSide for PC](https://github.com/ggzeux/bSide-PC)**.
 
 
 </div>
@@ -111,8 +111,8 @@ We welcome contributions to bSide! Please review our [Contributing Guide](CONTRI
 
 ### Thanks to all contributors ❤
 
-<a href="https://github.com/TeamBitChord/bSide/graphs/contributors">
-  <img src="https://raw.githubusercontent.com/TeamBitChord/bSide/contributors/contributors.svg" />
+<a href="https://github.com/ggzeux/bSide/graphs/contributors">
+  <img src="https://raw.githubusercontent.com/ggzeux/bSide/contributors/contributors.svg" />
 </a>
 
 </div>
@@ -125,8 +125,6 @@ We welcome contributions to bSide! Please review our [Contributing Guide](CONTRI
 
 bSide is free and always will be — if it's earned a spot in your rotation, you can chip in here:
 
-<a href="https://ko-fi.com/kushagrasinghx" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/donate/kofi-singular-alt/cozy.svg" alt="Support me on Ko-fi" height="55"/></a>
-<a href="https://paypal.me/kuxhagrasingh" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/donate/paypal-plural/cozy.svg" alt="Support us on PayPal" height="55"/></a>
 
 <br/>
 <img src="upi_support.jpg" alt="UPI Support" width="250" />
