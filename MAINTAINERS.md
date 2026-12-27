@@ -16,4 +16,5 @@ This list is automatically generated from GitHub repository contributor data.
 
 <!-- BEGIN CONTRIBUTORS -->
 - [@ggzeux](https://github.com/ggzeux)
+- [@kiramodsbp](https://github.com/kiramodsbp)
 <!-- END CONTRIBUTORS -->
